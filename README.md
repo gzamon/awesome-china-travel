@@ -83,8 +83,8 @@ Maintained by [China Field Notes](https://en.trychina.one/). **Last reviewed: 16
 - [Time Out Beijing](https://www.timeout.com/beijing) and [Time Out Shanghai](https://www.timeout.com/shanghai) - What is on, where to eat and drink.
 - [The Beijinger](https://www.thebeijinger.com/) - English-language Beijing listings and expat news.
 - [Beijing municipal government (English)](https://english.beijing.gov.cn/) and [Shanghai municipal government (English)](https://english.shanghai.gov.cn/) - Official service information, transport and parks.
-- [Open Workshops (editorial)](https://open-workshops.wxuefeng.workers.dev/?place=China#browse) - Find hands-on workshops in China, from porcelain carving in Jingdezhen to bamboo weaving in Hangzhou, with fees and booking details.
-- [Parallel Post (editorial)](https://parallel-post.wxuefeng.workers.dev/) - Match your hometown with a place in China at a similar distance from the equator and discover a local speciality.
+- [Open Workshops (editorial)](https://open-workshops.wxuefeng.workers.dev/field-notes/china-workshop-phrases/) - Copy Chinese questions to ask a craft studio about class times, joining solo or packing a finished piece for the trip home.
+- [Parallel Post (editorial)](https://parallel-post.wxuefeng.workers.dev/#journal) - Browse 25 illustrated city pairs to discover local specialities in China, from Weifang kites to Chaozhou tea.
 
 ## Food and culture
 
@@ -92,8 +92,8 @@ Maintained by [China Field Notes](https://en.trychina.one/). **Last reviewed: 16
 - [Omnivore's Cookbook](https://omnivorescookbook.com/) - Clear, well-tested Chinese recipes written for a home kitchen.
 - [Dianping](https://www.dianping.com/) - Read the local reviews before choosing a restaurant.
 - Local etiquette: ask at your hotel, or see [China Field Notes — dining etiquette (editorial)](https://en.trychina.one/guides/china-dining-etiquette/).
-- [Shelf Translator (editorial)](https://shelf-translator.wxuefeng.workers.dev/) - Search grocery labels by Chinese characters or pinyin to tell ingredients like light and dark soy sauce apart.
-- [Made Here China (editorial)](https://madeherechina.com/) - Explore a city map and short films about local specialities, from Liuzhou rice noodles to Jingdezhen porcelain.
+- [Shelf Translator (editorial)](https://shelf-translator.wxuefeng.workers.dev/#dish-guides) - Turn two Chinese dishes into one shopping list with Chinese labels, pinyin and English names for shared ingredients.
+- [Made Here China (editorial)](https://madeherechina.com/reads/) - Explore the craft behind Jingdezhen porcelain, the borrowed views of Suzhou gardens and the flavours of Anxi tea in illustrated stories with maps.
 
 ## Health and safety
 
